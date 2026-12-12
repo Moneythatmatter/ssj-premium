@@ -1,0 +1,371 @@
+/*============================================================================================*/
+/* Your custom styles below */
+/*============================================================================================*/
+
+/* ===================== SEO Content Sections ===================== */
+
+.seo-section {
+    padding: 60px 0;
+}
+
+.seo-section .section-intro {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.seo-section .section-intro p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Why Choose Us cards */
+.why-choose-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.why-choose-card {
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-choose-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.why-choose-card .icon-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f8f0e3 0%, #f0e0c8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 28px;
+}
+
+.why-choose-card h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.why-choose-card p {
+    font-size: 14px;
+    color: #777;
+    margin: 0;
+}
+
+/* Services grid */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-3px);
+}
+
+.service-item .service-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #da0000 0%, #b30000 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 22px;
+}
+
+.service-item h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    color: #333;
+}
+
+/* Target audience cards */
+.audience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.audience-card {
+    padding: 30px;
+    background: #f9f5ef;
+    border-radius: 12px;
+    border-left: 4px solid #da0000;
+    transition: background 0.3s ease;
+}
+
+.audience-card:hover {
+    background: #f3ece0;
+}
+
+.audience-card h4 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.audience-card p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+/* Location grid */
+.location-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.location-item {
+    text-align: center;
+    padding: 30px 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+}
+
+.location-item .loc-icon {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.location-item h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+/* CTA Banner */
+.cta-banner {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    padding: 80px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(218, 0, 0, 0.08) 0%, transparent 60%);
+    animation: ctaPulse 6s ease-in-out infinite;
+}
+
+@keyframes ctaPulse {
+    0%, 100% { transform: scale(1); opacity: 0.5; }
+    50% { transform: scale(1.1); opacity: 1; }
+}
+
+.cta-banner .title h2 {
+    color: #fff !important;
+    position: relative;
+    z-index: 1;
+}
+
+.cta-banner .title small {
+    color: rgba(255, 255, 255, 0.7) !important;
+    position: relative;
+    z-index: 1;
+}
+
+.cta-banner p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 17px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    position: relative;
+    z-index: 1;
+    line-height: 1.7;
+}
+
+.cta-banner .btn_1 {
+    position: relative;
+    z-index: 1;
+    font-size: 16px;
+    padding: 14px 40px;
+}
+
+/* Sticky Call Now button */
+.sticky-call-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: callBtnPulse 2s ease-in-out infinite;
+}
+
+.sticky-call-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 25px rgba(37, 211, 102, 0.6);
+    color: #fff;
+    text-decoration: none;
+}
+
+.sticky-call-btn i {
+    font-size: 20px;
+}
+
+@keyframes callBtnPulse {
+    0%, 100% { box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); }
+    50% { box-shadow: 0 4px 25px rgba(37, 211, 102, 0.7); }
+}
+
+/* Background alternation for SEO sections */
+.seo-section.bg-light-warm {
+    background-color: #faf7f2;
+}
+
+.seo-section .title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.seo-section .seo-closing {
+    text-align: center;
+    max-width: 700px;
+    margin: 30px auto 0;
+    font-style: italic;
+    color: #666;
+    font-size: 15px;
+}
+
+/* SEO intro block */
+.seo-intro-block {
+    padding: 50px 0 0;
+}
+
+.seo-intro-block p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #555;
+    max-width: 900px;
+    margin: 0 auto 20px;
+    text-align: center;
+}
+
+/* Room features list */
+.room-features-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin: 25px auto;
+    max-width: 800px;
+    padding: 0;
+}
+
+.room-features-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background: #f9f5ef;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #444;
+    list-style: none;
+}
+
+.room-features-list li i {
+    color: #da0000;
+    font-size: 16px;
+}
+
+/* Hero H1 styling */
+.hero-h1 {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 16px;
+    color: #fff;
+    margin-top: 10px;
+    line-height: 1.6;
+    max-width: 500px;
+}
+
+@media (max-width: 768px) {
+    .sticky-call-btn {
+        bottom: 80px;
+        right: 15px;
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .cta-banner {
+        padding: 50px 0;
+    }
+
+    .why-choose-grid,
+    .services-grid,
+    .audience-grid,
+    .location-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .seo-section {
+        padding: 40px 0;
+    }
+
+    .hero-h1 {
+        font-size: 28px;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+    }
+}

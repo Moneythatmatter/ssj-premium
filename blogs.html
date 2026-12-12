@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google site verification -->
+    <meta name="google-site-verification" content="b_ElKagXyUNV43MRPf2EjJ8Ds9rlAmhs5NnwP9d0LC8" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MEL9EZ81Y2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-MEL9EZ81Y2');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog | SSJ Premium Hotels Patrapada Bhubaneswar</title>
+
+    <!-- Meta Description -->
+    <meta name="description"
+        content="Read the latest articles and travel guides about hotels in Patrapada Bhubaneswar. Tips, comparisons, and trends from SSJ Premium Hotels.">
+
+    <!-- Author -->
+    <meta name="author" content="SSJ Premium Hotels">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://hotelssjpremium.in/blogs.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Blog | SSJ Premium Hotels Patrapada Bhubaneswar">
+    <meta property="og:description"
+        content="Read the latest articles and travel guides about hotels in Patrapada Bhubaneswar. Tips, comparisons, and trends from SSJ Premium Hotels.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hotelssjpremium.in/blogs.html">
+    <meta property="og:image" content="https://hotelssjpremium.in/img/ssj_premium_hotels_outside_full_view.jpg">
+    <meta property="og:site_name" content="Hotel SSJ Premium">
+
+    <!-- Favicons-->
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" type="image/x-icon" href="img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114"
+        href="img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144"
+        href="img/apple-touch-icon-144x144-precomposed.png">
+    <link rel="stylesheet" href="ajax/libs/material-design-iconic-font/2.2.0/css/material-design-iconic-font.min.css">
+
+    <!-- GOOGLE WEB FONT-->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="css2?family=Caveat:wght@400;500&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/vendors.min.css" rel="stylesheet">
+
+    <!-- YOUR CUSTOM CSS -->
+    <link href="css/custom.css" rel="stylesheet">
+
+    <style>
+        /* ===== Blog Listing Hero ===== */
+        .blogs-hero {
+            background: linear-gradient(135deg, rgba(26, 26, 46, 0.88), rgba(15, 52, 96, 0.88)), url('img/new/room-1.JPG') center center / cover no-repeat;
+            padding: 150px 0 90px;
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .blogs-hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 80px;
+            background: linear-gradient(to top, #fafbfc, transparent);
+        }
+
+        .blogs-hero h1 {
+            color: #fff;
+            font-weight: 700;
+            font-size: 42px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .blogs-hero p {
+            max-width: 600px;
+            margin: 0 auto;
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        /* ===== Blog Listing Grid ===== */
+        .blogs-listing-area {
+            padding: 60px 0 80px;
+            background-color: #fafbfc;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 35px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* ===== Blog Card ===== */
+        .blog-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.35s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .blog-card-img {
+            position: relative;
+            overflow: hidden;
+            height: 230px;
+        }
+
+        .blog-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .blog-card:hover .blog-card-img img {
+            transform: scale(1.08);
+        }
+
+        .blog-card-img .blog-tag {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: linear-gradient(135deg, #da0000, #a80000);
+            color: #fff;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .blog-card-body {
+            padding: 28px 28px 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card-meta {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 14px;
+            font-size: 13px;
+            color: #888;
+        }
+
+        .blog-card-meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .blog-card-meta i {
+            font-size: 14px;
+            color: #da0000;
+        }
+
+        .blog-card-body h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 12px;
+            line-height: 1.4;
+            transition: color 0.3s ease;
+        }
+
+        .blog-card:hover .blog-card-body h2 {
+            color: #da0000;
+        }
+
+        .blog-card-body p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #666;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .blog-card-footer {
+            padding: 0 28px 24px;
+        }
+
+        .read-more-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #da0000;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            padding: 10px 22px;
+            border: 2px solid #da0000;
+            border-radius: 30px;
+        }
+
+        .read-more-btn:hover {
+            background: #da0000;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .read-more-btn i {
+            font-size: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .read-more-btn:hover i {
+            transform: translateX(4px);
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 767px) {
+            .blogs-hero {
+                padding: 130px 0 70px;
+            }
+
+            .blogs-hero h1 {
+                font-size: 28px;
+            }
+
+            .blog-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+                padding: 0 10px;
+            }
+
+            .blog-card-img {
+                height: 200px;
+            }
+
+            .blog-card-body {
+                padding: 22px 22px 16px;
+            }
+
+            .blog-card-footer {
+                padding: 0 22px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-offset="120" data-bs-target="#mainNav">
+
+    <header class="fixed_header menu_v1">
+        <div class="layer"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-3 col-5">
+                    <a href="https://hotelssjpremium.in" class="logo_normal"><img src="img/ssj_premium_hotel_blog.png"
+                            width="100" height="auto" alt="SSJ Premium Logo" class="img-fluid"></a>
+                    <a href="index.html" class="logo_sticky"><img src="img/ssj_premium_hotel_blog.png" width="100"
+                            height="auto" alt="SSJ PREMIUM LOGO" class="img-fluid"></a>
+                </div>
+                <div class="col-md-9 col-7">
+                    <div class="main-menu">
+                        <a href="#" class="closebt open_close_menu"><i class="bi bi-x"></i></a>
+                        <div class="logo_panel">
+                            <img src="img/ssj_premium_hotel_blog.png" width="100" height="34" alt="SSJ PREMIUM LOGO">
+                        </div>
+                        <nav id="mainNav">
+                            <ul>
+                                <li><a href="https://hotelssjpremium.in"
+                                        class="js-scroll-trigger animated_link">Home</a></li>
+                                <li><a href="index.html#about" class="js-scroll-trigger animated_link">About</a></li>
+                                <li><a href="index.html#rooms" class="js-scroll-trigger animated_link">Rooms</a></li>
+                                <li><a href="index.html#gallery" class="js-scroll-trigger animated_link">Gallery</a>
+                                </li>
+                                <li><a href="blogs.html"
+                                        class="js-scroll-trigger animated_link">Blog</a></li>
+                                <li><a href="index.html#contacts" class="js-scroll-trigger animated_link">Contacts</a>
+                                </li>
+                                <li>
+                                    <div class="dFlex">
+                                        <a href="https://www.booking.hotelssjpremium.in" target="_blank"
+                                            class="js-scroll-trigger btn_1 spacial_btn">Book Now</a>
+                                    </div>
+                                </li>
+                                <li><a class="whatsappBtn" target="_blank" href="https://wa.me/+917656949417"><img
+                                            src="img/whatsapp-icon.gif"
+                                            alt="SSJ Premium whatsapp gif"><span>WhatsApp</span></a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="hamburger_2 open_close_menu float-end">
+                        <div class="hamburger__box">
+                            <div class="hamburger__inner"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="blogs-hero">
+            <div class="container">
+                <h1>Our Blog</h1>
+                <p>Travel tips, hotel guides, and insider insights to make your Patrapada stay unforgettable.</p>
+            </div>
+        </section>
+
+        <!-- Blog Listing -->
+        <section class="blogs-listing-area">
+            <div class="container">
+                <div class="blog-grid">
+
+                    <!-- Blog Card: Premium Rooms Worth It? -->
+                    <article class="blog-card" id="blog-premium-rooms-worth-it">
+                        <a href="premium-rooms-patrapada-worth-it.html" class="blog-card-img">
+                            <img src="img/new/room-3.JPG"
+                                alt="Best Premium Rooms in Patrapada Bhubaneswar">
+                            <span class="blog-tag">Guide</span>
+                        </a>
+                        <div class="blog-card-body">
+                            <div class="blog-card-meta">
+                                <span><i class="bi bi-calendar3"></i> April 2026</span>
+                                <span><i class="bi bi-clock"></i> 11 min read</span>
+                            </div>
+                            <h2>Best Premium Rooms in Patrapada Bhubaneswar – Are They Worth It?</h2>
+                            <p>A complete breakdown of premium rooms in Patrapada — features, pricing, who should choose them, and whether the upgrade is truly worth it for your stay.</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <a href="premium-rooms-patrapada-worth-it.html" class="read-more-btn">
+                                Read Article <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Card: Hotel Trends 2026 (SEO Optimized) -->
+                    <article class="blog-card" id="blog-trends-2026-seo">
+                        <a href="hotel-trends-patrapada-bhubaneswar-2026.html" class="blog-card-img">
+                            <img src="img/new/restaurant-1.JPG"
+                                alt="Hotels in Patrapada Bhubaneswar Trends 2026">
+                            <span class="blog-tag">Trends 2026</span>
+                        </a>
+                        <div class="blog-card-body">
+                            <div class="blog-card-meta">
+                                <span><i class="bi bi-calendar3"></i> April 2026</span>
+                                <span><i class="bi bi-clock"></i> 14 min read</span>
+                            </div>
+                            <h2>Hotel Trends in Patrapada Bhubaneswar: What Travelers Prefer in 2026</h2>
+                            <p>Explore the rise of premium rooms, affordable luxury, family-friendly stays, and tech-driven hospitality shaping hotels in Patrapada Bhubaneswar in 2026.</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <a href="hotel-trends-patrapada-bhubaneswar-2026.html" class="read-more-btn">
+                                Read Article <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Card 1 -->
+                    <article class="blog-card" id="blog-hotel-trends">
+                        <a href="blog-hotel-trends-patrapada-2026.html" class="blog-card-img">
+                            <img src="img/new/room-2.JPG"
+                                alt="Hotel Trends in Patrapada Bhubaneswar 2026">
+                            <span class="blog-tag">Trends</span>
+                        </a>
+                        <div class="blog-card-body">
+                            <div class="blog-card-meta">
+                                <span><i class="bi bi-calendar3"></i> April 2026</span>
+                                <span><i class="bi bi-clock"></i> 10 min read</span>
+                            </div>
+                            <h2>Hotel Trends in Patrapada Bhubaneswar: What Travelers Prefer in 2026?</h2>
+                            <p>Discover the latest hospitality trends shaping Patrapada in 2026 — from premium stays and personalized experiences to tech-driven hotels and wellness-focused accommodations.</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <a href="blog-hotel-trends-patrapada-2026.html" class="read-more-btn">
+                                Read Article <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Card 2 -->
+                    <article class="blog-card" id="blog-budget-vs-premium">
+                        <a href="blog-budget-vs-premium-hotels-patrapada.html" class="blog-card-img">
+                            <img src="img/new/room-1.JPG"
+                                alt="Budget vs Premium Hotels in Patrapada Bhubaneswar">
+                            <span class="blog-tag">Guide</span>
+                        </a>
+                        <div class="blog-card-body">
+                            <div class="blog-card-meta">
+                                <span><i class="bi bi-calendar3"></i> March 2026</span>
+                                <span><i class="bi bi-clock"></i> 12 min read</span>
+                            </div>
+                            <h2>Patrapada Hotels Compared: Budget vs Premium Stays Explained</h2>
+                            <p>Compare budget and premium hotels in Patrapada, Bhubaneswar to find the best stay that suits your needs and budget. A detailed guide with practical insights.</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <a href="blog-budget-vs-premium-hotels-patrapada.html" class="read-more-btn">
+                                Read Article <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Area Start -->
+    <footer class="footer-area">
+        <div class="footer-widget-area">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12 mb-4">
+                        <div class="single-footer-widget">
+                            <div class="footer-logo">
+                                <a href="index.html"><img src="img/ssj_premium_hotel_blog.png" class="footer_logo"
+                                        alt="SSJ PREMIUM HOTELS LOGO"></a>
+                            </div>
+                            <p>SSJ Premium Hotels offers a perfect blend
+                                of comfort, convenience, and modern
+                                amenities.
+                                Known for exceptional service and
+                                elegantly designed rooms, it s ideal for
+                                both
+                                business
+                                and leisure travelers
+                            </p>
+                            <div class="social-icons">
+                                <a href="https://www.facebook.com/hotelssjpremium" target="_blank"><i
+                                        class="zmdi zmdi-facebook"></i></a>
+                                <a href="https://www.instagram.com/hotel_ssj_premium" target="_blank"><i
+                                        class="zmdi zmdi-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12 mb-4">
+                        <div class="single-footer-widget">
+                            <h3>contact us</h3>
+                            <a href="https://www.google.com/maps/place/SSJ+PREMIUM/@20.2429566,85.7733826,17z/data=!3m1!4b1!4m9!3m8!1s0x3a19a7affaa56b99:0x8bd999f7592a6e03!5m2!4m1!1i2!8m2!3d20.2429516!4d85.7759575!16s%2Fg%2F11vcxcpp59?entry=ttu&g_ep=EgoyMDI0MDkyNC4wIKXMDSoASAFQAw%3D%3D"
+                                target="_blank">
+                                <div class="c-info">
+                                    <span><i class="zmdi zmdi-pin"></i></span>
+                                    <span>Reach us :<br>Aiginia,
+                                        Patrapada,
+                                        Bhubaneswar,<br>Odisha
+                                        751019</span>
+                                </div>
+                            </a> <a href="mailto:ssjresorts2022@gmail.com">
+                                <div class="c-info">
+                                    <span><i class="zmdi zmdi-email"></i></span>
+                                    <span>Mail Us :<br>ssjresorts2022@gmail.com</span>
+                                </div>
+                            </a>
+                            <a href="tel:7656949427">
+                                <div class="c-info">
+                                    <span><i class="zmdi zmdi-phone"></i></span>
+                                    <span>Contact Us :<br>7656949427</span>
+                                </div>
+                            </a>
+                            <a href="tel:7656949417">
+                                <div class="c-info">
+                                    <span><i class="zmdi zmdi-phone"></i></span>
+                                    <span>Contact Us :<br>7656949417</span>
+                                </div>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-4 col-sm-6 col-xs-12 mb-4">
+                        <div class="single-footer-widget">
+                            <h3>quick links</h3>
+                            <ul class="footer-list">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="index.html#rooms">Rooms</a></li>
+                                <li><a href="index.html#gallery">Gallery</a></li>
+                                <li><a href="blogs.html">Blog</a></li>
+                                <li><a href="index.html#contacts">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-12 col-sm-6 col-xs-12 mb-4">
+                        <div class="single-footer-widget" style="padding: 0 30px 0 30px;">
+                            <iframe
+                                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fhotelssjpremium&tabs=timeline&width=340&height=500&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId=1728412797490592"
+                                width="100%" height="400" style="border:none;overflow:hidden" scrolling="no"
+                                frameborder="0" allowfullscreen="true"
+                                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- Footer Widget End -->
+        <!-- Footer Bottom Area Start -->
+        <div class="footer-bottom-area bg-black">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="footer-text text-center">
+                            <span>© 2024 All Rights Reserved by <a href>SSJ Premium</a> ||
+                                Powered By <a href="https://retrodtech.com" target="_blank"><img src="img/new_logo.png"
+                                        style="width: 80px;" alt></a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer Bottom Area End -->
+    </footer>
+
+    <!-- COMMON SCRIPTS -->
+    <script src="js/common_scripts.js"></script>
+    <script src="js/common_functions.js"></script>
+    <script src="js/jquery.easing.min.js"></script>
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/66f3f34f4cbc4814f7de7632/1i8kesru4';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+
+</body>
+
+</html>

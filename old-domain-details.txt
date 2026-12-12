@@ -1,0 +1,2 @@
+CNAME	www	hotelssjpremium.in.	1 Hour
+A	@	139.59.38.42	600 seconds
