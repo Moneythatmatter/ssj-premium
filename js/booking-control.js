@@ -5,7 +5,7 @@
  * bookingEnabled: false → clicks show the modal message instead.
  */
 var BOOKING_CONFIG = {
-  bookingEnabled: false,
+  bookingEnabled: true,
   bookingUrl: "https://www.booking.hotelssjpremium.in",
 
   modalTitle: "Online Booking Unavailable",
